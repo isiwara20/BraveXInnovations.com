@@ -202,7 +202,7 @@ if (!function_exists('ezymart_ensure_catalog_taxonomy_v3')) {
             $keepCatIdList = implode(',', array_map('intval', array_values($newCatIds)));
             $keepSubIdList = implode(',', array_map('intval', array_values($newSubIds)));
             if ($keepCatIdList !== '') {
-                $fallbackCatId = $newCatIds['sutis-audio'] ?? reset($newCatIds);
+                $fallbackCatId = $newCatIds['acoustic-audio'] ?? $newCatIds['sutis-audio'] ?? reset($newCatIds);
                 $conn->exec("UPDATE products SET category_id = {$fallbackCatId}, subcategory_id = NULL WHERE category_id NOT IN ({$keepCatIdList})");
                 $conn->exec("DELETE FROM subcategories WHERE id NOT IN ({$keepSubIdList})");
                 $conn->exec("DELETE FROM categories WHERE id NOT IN ({$keepCatIdList})");

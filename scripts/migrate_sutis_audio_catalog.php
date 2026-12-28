@@ -1,6 +1,6 @@
 <?php
 /**
- * One-shot: replace cinnamon taxonomy with Sutis Audio catalog.
+ * One-shot: replace cinnamon taxonomy with Acoustic Audio catalog.
  * Run: php scripts/migrate_sutis_audio_catalog.php
  */
 require_once __DIR__ . '/../config/database.php';
@@ -8,8 +8,8 @@ require_once __DIR__ . '/../helpers/schema_guard.php';
 
 $taxonomy = [
     [
-        'name' => 'Sutis Audio',
-        'slug' => 'sutis-audio',
+        'name' => 'Acoustic Audio',
+        'slug' => 'acoustic-audio',
         'sort_order' => 1,
         'items' => [
             'Portable Wireless Speaker (Flagship)',
@@ -54,7 +54,7 @@ $taxonomy = [
     ],
 ];
 
-function sutis_slug(string $name): string
+function acoustic_slug(string $name): string
 {
     $slug = strtolower(trim($name));
     $slug = preg_replace('/[^a-z0-9]+/', '-', $slug);
@@ -96,14 +96,14 @@ try {
     $findProd = $conn->prepare("SELECT id FROM products WHERE slug = :slug LIMIT 1");
     $insProd = $conn->prepare(
         "INSERT INTO products (category_id, subcategory_id, name, slug, description, price, original_price, stock, author, status, approval_status, featured, sort_order, made_in_sri_lanka, export_ready, quality_verified, min_order_qty)
-         VALUES (:cid, :sid, :name, :slug, :description, :price, :original_price, :stock, 'Sutis Audio', 'active', 'approved', 0, :sort, 0, 1, 1, 1)"
+         VALUES (:cid, :sid, :name, :slug, :description, :price, :original_price, :stock, 'Acoustic Audio', 'active', 'approved', 0, :sort, 0, 1, 1, 1)"
     );
     $updProd = $conn->prepare(
-        "UPDATE products SET category_id = :cid, subcategory_id = :sid, name = :name, description = :description, status = 'active', approval_status = 'approved', author = 'Sutis Audio', sort_order = :sort, made_in_sri_lanka = 0 WHERE id = :id"
+        "UPDATE products SET category_id = :cid, subcategory_id = :sid, name = :name, description = :description, status = 'active', approval_status = 'approved', author = 'Acoustic Audio', sort_order = :sort, made_in_sri_lanka = 0 WHERE id = :id"
     );
 
     $basePrices = [
-        'sutis-audio' => 8990,
+        'acoustic-audio' => 8990,
         'power-charging' => 3990,
         'desk-smart-lifestyle' => 3490,
     ];
@@ -111,7 +111,7 @@ try {
     foreach ($taxonomy as $cat) {
         $findCat->execute([':slug' => $cat['slug']]);
         $catId = $findCat->fetchColumn();
-        $desc = $cat['name'] . ' by Sutis Audio';
+        $desc = $cat['name'] . ' by Acoustic Audio';
         if ($catId) {
             $catId = (int)$catId;
             $updCat->execute([':name' => $cat['name'], ':description' => $desc, ':sort' => $cat['sort_order'], ':id' => $catId]);
@@ -123,7 +123,7 @@ try {
         $sort = 1;
         $base = $basePrices[$cat['slug']] ?? 4990;
         foreach ($cat['items'] as $itemName) {
-            $subSlug = sutis_slug($itemName);
+            $subSlug = acoustic_slug($itemName);
             $findSub->execute([':slug' => $subSlug]);
             $subId = $findSub->fetchColumn();
             if ($subId) {
@@ -137,7 +137,7 @@ try {
             $prodSlug = $subSlug;
             $price = $base + ($sort * 500);
             $orig = (int)round($price * 1.18);
-            $prodDesc = $itemName . ' from the Sutis Audio collection.';
+            $prodDesc = $itemName . ' from the Acoustic Audio collection.';
             $findProd->execute([':slug' => $prodSlug]);
             $prodId = $findProd->fetchColumn();
             if ($prodId) {
@@ -167,8 +167,8 @@ try {
     }
 
     $conn->prepare(
-        "INSERT INTO site_settings (setting_key, value) VALUES ('store_tagline', 'Sutis Audio')
-         ON DUPLICATE KEY UPDATE value = 'Sutis Audio'"
+        "INSERT INTO site_settings (setting_key, value) VALUES ('store_tagline', 'Acoustic Audio')
+         ON DUPLICATE KEY UPDATE value = 'Acoustic Audio'"
     )->execute();
 
     $conn->prepare(
@@ -183,7 +183,7 @@ try {
         ezymart_cache_delete('subcategories_active');
     }
 
-    echo "Sutis Audio catalog applied.\n";
+    echo "Acoustic Audio catalog applied.\n";
 } catch (Throwable $e) {
     if ($conn->inTransaction()) {
         $conn->rollBack();

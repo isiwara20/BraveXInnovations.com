@@ -27,7 +27,7 @@ if (!empty($policyCustomBanner) && is_file($policyBannerRoot . '/' . $policyCust
     $policyBannerPath = $policyCustomBanner;
 } else {
     foreach ([
-        'assets/images/sutis-audio-split.jpg',
+        'assets/images/acoustic-audio-split.jpg',
         'assets/images/bravex-store.jpg',
         'assets/images/M01.webp',
         'assets/images/about/ezymart-about-banner.webp',

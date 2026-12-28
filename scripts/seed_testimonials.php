@@ -18,7 +18,7 @@ $items = [
         'name' => 'Kasun Perera',
         'email' => 'kasun.p@example.com',
         'rating' => 5,
-        'message' => 'The Sutis Audio portable wireless speaker exceeded my expectations! Rich bass, crisp vocals, and the wooden finish looks super premium on my desk. Fast delivery to Colombo too.',
+        'message' => 'The Acoustic Audio portable wireless speaker exceeded my expectations! Rich bass, crisp vocals, and the wooden finish looks super premium on my desk. Fast delivery to Colombo too.',
     ],
     [
         'name' => 'Nethmi Fernando',

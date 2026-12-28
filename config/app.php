@@ -32,7 +32,7 @@ define('STORE_OWNER', 'BraveX Innovations');
 define('STORE_BUSINESS_REG', '');
 define('STORE_DIRECTOR', 'Sitrampalam Sanjay, Mudheesh Rav');
 define('STORE_DIRECTOR_TITLE', 'Founders');
-define('STORE_TAGLINE', 'Sutis Audio');
+define('STORE_TAGLINE', 'Acoustic Audio');
 
 /**
  * Canonical site URL for SMS, emails, and other outbound links.

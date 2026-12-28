@@ -16,7 +16,7 @@
                                 'style' => 'height:72px;max-height:76px;width:auto;object-fit:contain;'
                             ]); ?>
                         </div>
-                        <p class="brand-desc" style="text-align: justify;"><?php echo STORE_DOMAIN; ?> is your destination for Sutis Audio — portable speakers, earbuds, headphones, fast charging, and smart desk essentials built for everyday performance.</p>
+                        <p class="brand-desc" style="text-align: justify;"><?php echo STORE_DOMAIN; ?> is your destination for Acoustic Audio — portable speakers, earbuds, headphones, fast charging, and smart desk essentials built for everyday performance.</p>
                         <div class="footer-contact">
                             <p class="footer-contact-line">
                                 <i class="fas fa-map-marker-alt" aria-hidden="true"></i>

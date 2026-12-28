@@ -56,7 +56,7 @@ try {
         [$name, $slug, $order] = $c;
         $find->execute([':s' => $slug]);
         $id = $find->fetchColumn();
-        $desc = $name . ' by Sutis Audio';
+        $desc = $name . ' by Acoustic Audio';
         if ($id) {
             $upd->execute([':n' => $name, ':d' => $desc, ':o' => $order, ':id' => (int)$id]);
             $ids[$slug] = (int)$id;
@@ -66,7 +66,7 @@ try {
         }
     }
 
-    $conn->exec("UPDATE categories SET status = 'inactive' WHERE slug IN ('sutis-audio', 'power-charging')");
+    $conn->exec("UPDATE categories SET status = 'inactive' WHERE slug IN ('sutis-audio', 'acoustic-audio', 'power-charging')");
 
     $mapProd = $conn->prepare('UPDATE products SET category_id = :cid WHERE slug = :slug');
     $mapSub = $conn->prepare('UPDATE subcategories SET category_id = :cid, status = \'active\' WHERE slug = :slug');

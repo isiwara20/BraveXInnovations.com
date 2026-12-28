@@ -18,7 +18,7 @@ $contactBannerPath = '';
 $contactBannerRoot = dirname(__DIR__);
 foreach ([
     'assets/images/contact/bravex-contact-banner.jpg',
-    'assets/images/sutis-audio-split.jpg',
+    'assets/images/acoustic-audio-split.jpg',
     'assets/images/bravex-store.jpg',
     'assets/images/contact/ezymart-contact-banner.webp',
     'assets/images/contact/ezymart-contact-banner.jpg',

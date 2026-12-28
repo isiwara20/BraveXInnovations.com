@@ -16,6 +16,7 @@ if (!function_exists('bx_page_hero_resolve_image')) {
         $root = dirname(__DIR__, 2);
         $candidates = array_values(array_filter([
             $preferred,
+            'assets/images/acoustic-audio-split.jpg',
             'assets/images/sutis-audio-split.jpg',
             'assets/images/M01.webp',
             'assets/images/bravex-store.jpg',

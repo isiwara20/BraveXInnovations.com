@@ -6,14 +6,14 @@ $aboutBannerPath = '';
 $aboutStoryImagePath = '';
 $aboutBannerRoot = dirname(__DIR__);
 
-foreach (['assets/images/bravex-store.jpg', 'assets/images/sutis-audio-split.jpg', 'assets/images/about/ezymart-about-banner.webp', 'assets/images/about/ezymart-about-banner.jpg'] as $candidate) {
+foreach (['assets/images/bravex-store.jpg', 'assets/images/acoustic-audio-split.jpg', 'assets/images/about/ezymart-about-banner.webp', 'assets/images/about/ezymart-about-banner.jpg'] as $candidate) {
     if (is_file($aboutBannerRoot . '/' . $candidate)) {
         $aboutBannerPath = $candidate;
         break;
     }
 }
 
-foreach (['assets/images/sutis-audio-split.jpg', 'assets/images/M01.webp', 'assets/images/bravex-store.jpg', 'assets/images/about/ezymart-skincare-collection.webp'] as $candidate) {
+foreach (['assets/images/acoustic-audio-split.jpg', 'assets/images/M01.webp', 'assets/images/bravex-store.jpg', 'assets/images/about/ezymart-skincare-collection.webp'] as $candidate) {
     if (is_file($aboutBannerRoot . '/' . $candidate)) {
         $aboutStoryImagePath = $candidate;
         break;
@@ -1421,7 +1421,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
 <div class="etr-about-page bx-page-shell">
     <div class="container">
         <?php
-        $pageHeroKicker = $tagline !== '' ? $tagline : 'Sutis Audio';
+        $pageHeroKicker = $tagline !== '' ? $tagline : 'Acoustic Audio';
         $pageHeroTitle = 'About <span>' . htmlspecialchars($storeName) . '</span>';
         $pageHeroLead = 'Premium audio, fast charging, and smart lifestyle gear — curated for everyday performance.';
         $pageHeroIcon = 'fa-headphones';
@@ -1435,7 +1435,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                 <div class="etr-about-highlight-item">
                     <i class="fas fa-volume-up" aria-hidden="true"></i>
                     <div>
-                        <strong>Genuine Sutis Audio</strong>
+                        <strong>Genuine Acoustic Audio</strong>
                         <span>Speakers, earbuds &amp; headphones for everyday sound.</span>
                     </div>
                 </div>
@@ -1462,7 +1462,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
             <div class="etr-about-stat">
                 <div class="etr-about-stat-icon"><i class="fas fa-headphones"></i></div>
                 <div class="etr-about-stat-info">
-                    <strong>Sutis</strong>
+                    <strong>Acoustic</strong>
                     <span>Audio Collection</span>
                 </div>
             </div>
@@ -1497,7 +1497,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                     <div class="etr-about-story-visual">
                         <?php if ($aboutStoryImagePath !== ''): ?>
                             <?php echo render_asset_image($aboutStoryImagePath, [
-                                'alt' => $storeName . ' — Sutis Audio products',
+                                'alt' => $storeName . ' — Acoustic Audio products',
                                 'loading' => 'lazy',
                                 'width' => 900,
                                 'height' => 675,
@@ -1506,7 +1506,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                         <div class="etr-about-story-badge">
                             <i class="fas fa-headphones"></i>
                             <div>
-                                <strong>Sutis Audio</strong>
+                                <strong>Acoustic Audio</strong>
                                 <span>Sound · Power · Lifestyle</span>
                             </div>
                         </div>
@@ -1515,11 +1515,11 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                         <span class="etr-about-eyebrow"><i class="fas fa-store"></i> Who We Are</span>
                         <h2><?php echo htmlspecialchars($storeName); ?> brings modern audio and lifestyle tech within easy reach</h2>
                         <p><?php echo htmlspecialchars($storeName); ?> was built for shoppers who want clear product choices, fair value, and a buying experience they can trust — from browsing to delivery.</p>
-                        <p><?php if ($ownerCompany !== ''): ?>Operated by <?php echo htmlspecialchars($ownerCompany); ?>, <?php endif; ?>we specialize in Sutis Audio: portable and home speakers, wireless earbuds and headphones, microphones, power banks, GaN chargers and cables, plus smart desk essentials for everyday work and living.</p>
+                        <p><?php if ($ownerCompany !== ''): ?>Operated by <?php echo htmlspecialchars($ownerCompany); ?>, <?php endif; ?>we specialize in Acoustic Audio: portable and home speakers, wireless earbuds and headphones, microphones, power banks, GaN chargers and cables, plus smart desk essentials for everyday work and living.</p>
                         <div class="etr-about-story-points">
                             <div class="etr-about-story-point">
                                 <div class="etr-about-point-icon"><i class="fas fa-volume-up"></i></div>
-                                <div><strong>Curated Sutis Audio range:</strong> Speakers, earbuds, headphones, and lifestyle gear selected for real-world performance.</div>
+                                <div><strong>Curated Acoustic Audio range:</strong> Speakers, earbuds, headphones, and lifestyle gear selected for real-world performance.</div>
                             </div>
                             <div class="etr-about-story-point">
                                 <div class="etr-about-point-icon"><i class="fas fa-handshake"></i></div>
@@ -1538,7 +1538,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                 <div class="etr-about-center-head">
                     <span class="etr-about-eyebrow"><i class="fas fa-compass"></i> What Drives Us</span>
                     <h2>Built for everyday performance and modern living</h2>
-                    <p>Everything at <?php echo htmlspecialchars($storeName); ?> is designed to make discovering and buying Sutis Audio simple — whether you need wireless sound, fast charging, or smart desk gear.</p>
+                    <p>Everything at <?php echo htmlspecialchars($storeName); ?> is designed to make discovering and buying Acoustic Audio simple — whether you need wireless sound, fast charging, or smart desk gear.</p>
                 </div>
                 <div class="etr-about-pillars" aria-label="Mission, vision and promise">
                     <div class="etr-about-mini-card">
@@ -1552,7 +1552,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                         <i class="fas fa-eye" aria-hidden="true"></i>
                         <div>
                             <h3>Our Vision</h3>
-                            <p>To be Sri Lanka’s trusted destination for Sutis Audio — known for quality products, honest value, and dependable service.</p>
+                            <p>To be Sri Lanka’s trusted destination for Acoustic Audio — known for quality products, honest value, and dependable service.</p>
                         </div>
                     </div>
                     <div class="etr-about-mini-card">
@@ -1576,7 +1576,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                         <div class="etr-about-value-icon"><i class="fas fa-shield-alt"></i></div>
                         <div class="etr-about-value-body">
                             <h3>Quality You Can Trust</h3>
-                            <p>We focus on genuine Sutis Audio products with clear details so you know exactly what you are buying.</p>
+                            <p>We focus on genuine Acoustic Audio products with clear details so you know exactly what you are buying.</p>
                         </div>
                     </div>
                     <div class="etr-about-value-card">
@@ -1605,9 +1605,9 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
 
             <section class="etr-about-section">
                 <div class="etr-about-center-head">
-                    <span class="etr-about-eyebrow"><i class="fas fa-headphones"></i> Sutis Audio Collection</span>
+                    <span class="etr-about-eyebrow"><i class="fas fa-headphones"></i> Acoustic Audio Collection</span>
                     <h2>Shop sound, power &amp; smart living</h2>
-                    <p><?php echo htmlspecialchars($storeName); ?> carries Sutis Audio across speakers, earbuds &amp; headphones, microphones, power banks, chargers &amp; cables, and desk &amp; smart lifestyle gear.</p>
+                    <p><?php echo htmlspecialchars($storeName); ?> carries Acoustic Audio across speakers, earbuds &amp; headphones, microphones, power banks, chargers &amp; cables, and desk &amp; smart lifestyle gear.</p>
                 </div>
                 <div class="etr-about-categories">
                     <a href="<?php echo BASE_URL; ?>shop.php?category=speakers" class="etr-about-category">
@@ -1676,7 +1676,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                 <div class="etr-about-center-head">
                     <span class="etr-about-eyebrow"><i class="fas fa-user-tie"></i> Leadership</span>
                     <h2>Messages from our co-founders</h2>
-                    <p>The people behind <?php echo htmlspecialchars($storeName); ?> — building Sutis Audio with quality, trust, and everyday innovation.</p>
+                    <p>The people behind <?php echo htmlspecialchars($storeName); ?> — building Acoustic Audio with quality, trust, and everyday innovation.</p>
                 </div>
                 <div class="etr-about-leaders">
                     <?php if ($hasOwner1): ?>
@@ -1700,7 +1700,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                             <p><?php echo nl2br(htmlspecialchars($owner1Msg)); ?></p>
                             <?php else: ?>
                             <p>At <?php echo htmlspecialchars($ownerCompany !== '' ? $ownerCompany : $storeName); ?>, our vision is to bring innovation, quality, and technology closer to everyone.</p>
-                            <p>We believe technology should make everyday life smarter, easier, and more connected. Through our Sutis Audio brand, we are committed to delivering quality audio products, innovative accessories, and modern lifestyle technology that our customers can trust.</p>
+                            <p>We believe technology should make everyday life smarter, easier, and more connected. Through our Acoustic Audio brand, we are committed to delivering quality audio products, innovative accessories, and modern lifestyle technology that our customers can trust.</p>
                             <p>Our journey is driven by passion, customer satisfaction, and a commitment to continuous improvement. Thank you for being part of our journey.</p>
                             <?php endif; ?>
                             <div class="etr-about-signature">
@@ -1740,7 +1740,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
                             <p><?php echo nl2br(htmlspecialchars($owner2Msg)); ?></p>
                             <?php else: ?>
                             <p>At <?php echo htmlspecialchars($ownerCompany !== '' ? $ownerCompany : $storeName); ?>, we are passionate about creating a future where technology, innovation, and quality come together to enhance everyday experiences.</p>
-                            <p>Through our Sutis Audio collection, we aim to bring customers closer to the latest advancements in audio technology, smart accessories, and lifestyle electronics — with trust and quality at the center.</p>
+                            <p>Through our Acoustic Audio collection, we aim to bring customers closer to the latest advancements in audio technology, smart accessories, and lifestyle electronics — with trust and quality at the center.</p>
                             <?php endif; ?>
                             <div class="etr-about-signature">
                                 <div>
@@ -1804,7 +1804,7 @@ html[data-theme="dark"] .etr-about-signature span { color: #cbb8a2; }
 
             <section class="etr-about-section">
                 <div class="etr-about-cta">
-                    <h2>Discover Sutis Audio at <?php echo htmlspecialchars($storeName); ?></h2>
+                    <h2>Discover Acoustic Audio at <?php echo htmlspecialchars($storeName); ?></h2>
                     <p>Shop wireless speakers, earbuds, GaN chargers, power banks, and smart desk essentials — with secure checkout and dedicated support.</p>
                     <div class="etr-about-hero-actions" style="justify-content:center;">
                         <a href="<?php echo BASE_URL; ?>shop.php" class="etr-about-btn primary"><i class="fas fa-store"></i> Visit Shop</a>

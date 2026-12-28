@@ -2077,15 +2077,15 @@ html[data-theme="dark"] .skincare-split {
             $bannerTitle = trim($banner['title'] ?? '');
             $bannerSubtitle = trim($banner['subtitle'] ?? '');
             $bannerButton = trim($banner['button_text'] ?? '') ?: 'Explore Now';
-            $bannerBadge = $isVid ? 'Sutis Audio' : 'Sutis Audio';
+            $bannerBadge = $isVid ? 'Acoustic Audio' : 'Acoustic Audio';
 
             if (empty($bannerTitle)) {
-                $bannerTitle = $isVid ? 'Premium Audio. Power. Lifestyle.' : 'Sutis Audio — Sound, Power & Lifestyle';
+                $bannerTitle = $isVid ? 'Premium Audio. Power. Lifestyle.' : 'Acoustic Audio — Sound, Power & Lifestyle';
             }
             if (empty($bannerSubtitle)) {
                 $bannerSubtitle = $isVid
                     ? 'Wireless speakers, earbuds, headphones, fast charging, and smart desk essentials designed for everyday performance.'
-                    : 'Discover portable speakers, noise-cancelling earbuds, GaN chargers, and smart lifestyle gear from Sutis Audio.';
+                    : 'Discover portable speakers, noise-cancelling earbuds, GaN chargers, and smart lifestyle gear from Acoustic Audio.';
             }
         ?>
         <div class="banner-slide <?php echo $idx === 0 ? 'is-active' : ''; ?>" data-media-type="<?php echo $isVid ? 'video' : 'image'; ?>">
@@ -2153,7 +2153,7 @@ html[data-theme="dark"] .skincare-split {
             <div class="lumak-hero-text">
                 <span class="lumak-hero-badge"><i class="fas fa-shopping-bag"></i> <?php echo STORE_TAGLINE; ?></span>
                 <h1>Welcome to <span class="lumak-gradient">BRAVEX INNOVATIONS</span></h1>
-                <p>Premium audio, power &amp; charging, and smart lifestyle products from Sutis Audio — by <?php echo STORE_OWNER; ?>.</p>
+                <p>Premium audio, power &amp; charging, and smart lifestyle products from Acoustic Audio — by <?php echo STORE_OWNER; ?>.</p>
                 <div class="lumak-hero-btns">
                     <a href="<?php echo BASE_URL; ?>shop.php" class="lumak-btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
                     <a href="<?php echo BASE_URL; ?>shop.php" class="lumak-btn-outline">Explore Collections <i class="fas fa-arrow-right"></i></a>
@@ -2210,7 +2210,7 @@ html[data-theme="dark"] .skincare-split {
                 <span class="banner-trust-icon" aria-hidden="true"><i class="fas fa-award"></i></span>
                 <span class="banner-trust-copy">
                     <strong class="banner-trust-title">Quality Guaranteed</strong>
-                    <span class="banner-trust-sub">Genuine Sutis Audio products</span>
+                    <span class="banner-trust-sub">Genuine Acoustic Audio products</span>
                 </span>
             </div>
             <div class="banner-trust-item">
@@ -2281,7 +2281,7 @@ html[data-theme="dark"] .skincare-split {
     <div class="container">
         <div class="collections-head anim-reveal">
             <div class="collections-head-copy">
-                <p class="collections-head-kicker">Sutis Audio</p>
+                <p class="collections-head-kicker">Acoustic Audio</p>
                 <h2>Shop by Collection</h2>
                 <p class="collections-head-sub">Browse speakers, earbuds, power, and smart desk gear — swipe through the runway.</p>
             </div>
@@ -2405,7 +2405,7 @@ html[data-theme="dark"] .skincare-split {
     <div class="container">
         <div class="collections-head anim-reveal">
             <div class="collections-head-copy">
-                <p class="collections-head-kicker">Sutis Audio</p>
+                <p class="collections-head-kicker">Acoustic Audio</p>
                 <h2>Popular Picks</h2>
                 <p class="collections-head-sub">Customer favorites across speakers, earbuds, chargers, and smart desk essentials.</p>
             </div>
@@ -2433,7 +2433,7 @@ html[data-theme="dark"] .skincare-split {
     <div class="container">
         <div class="skincare-split-wrap">
             <div class="skincare-split-media anim-parallax" aria-hidden="true">
-                <?php echo render_asset_image('assets/images/sutis-audio-split.jpg', [
+                <?php echo render_asset_image('assets/images/acoustic-audio-split.jpg', [
                     'alt' => '',
                     'width' => 1400,
                     'height' => 900,
@@ -2442,7 +2442,7 @@ html[data-theme="dark"] .skincare-split {
                 ]); ?>
             </div>
             <div class="skincare-split-content anim-reveal">
-                <span class="skincare-split-tag">Sutis Audio</span>
+                <span class="skincare-split-tag">Acoustic Audio</span>
                 <h2>Sound. Power. <em>Smart Living.</em></h2>
                 <p class="skincare-split-lead">Wireless speakers, noise-cancelling earbuds, GaN chargers, power banks, and smart desk essentials for everyday performance.</p>
                 <div class="skincare-split-btns">
@@ -2499,13 +2499,13 @@ html[data-theme="dark"] .skincare-split {
                     <div class="home-about-copy anim-reveal-left">
                         <p class="home-about-tag"><?php echo htmlspecialchars(store_owner_company()); ?></p>
                         <h2>About <em><?php echo htmlspecialchars(store_display_name()); ?></em></h2>
-                        <p class="home-about-lead">Sutis Audio brings together portable speakers, wireless earbuds, headphones, fast charging, and smart desk essentials. From flagship wireless sound to GaN chargers and everyday lifestyle tech, we curate performance gear for work, travel, and home.</p>
+                        <p class="home-about-lead">Acoustic Audio brings together portable speakers, wireless earbuds, headphones, fast charging, and smart desk essentials. From flagship wireless sound to GaN chargers and everyday lifestyle tech, we curate performance gear for work, travel, and home.</p>
                     </div>
                     <div class="home-about-facts">
                         <div class="home-about-fact">
                             <i class="fas fa-headphones"></i>
                             <div>
-                                <strong>Sutis Audio</strong>
+                                <strong>Acoustic Audio</strong>
                                 <span>Speakers, earbuds &amp; headphones</span>
                             </div>
                         </div>

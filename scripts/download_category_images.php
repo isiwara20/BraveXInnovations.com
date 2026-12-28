@@ -1,6 +1,6 @@
 <?php
 /**
- * Download real JPEG images for Sutis categories + subcategories (and backfill products).
+ * Download real JPEG images for Acoustic Audio categories + subcategories (and backfill products).
  * Fixes AVIF files that were saved with .jpg extensions.
  *
  * CLI: php scripts/download_category_images.php

@@ -157,7 +157,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 $apps = $dal->getAll();
 $bannerPreview = $currentBanner !== ''
     ? (BASE_URL . ltrim($currentBanner, '/'))
-    : asset_image_url('assets/images/sutis-audio-split.jpg');
+    : asset_image_url('assets/images/acoustic-audio-split.jpg');
 ?>
 <!DOCTYPE html>
 <html lang="en">

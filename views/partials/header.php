@@ -493,7 +493,7 @@ if ($isCurrentHomePage):
             </div>
             <div class="preloader-brand">
                 <span class="preloader-brand-title"><?php echo htmlspecialchars(strtoupper(store_display_name())); ?></span>
-                <span class="preloader-brand-tagline">Sutis Audio · Sound · Power · Living</span>
+                <span class="preloader-brand-tagline">Acoustic Audio · Sound · Power · Living</span>
             </div>
             <div class="preloader-progress-track" aria-hidden="true">
                 <div class="preloader-progress-bar"></div>
@@ -539,7 +539,7 @@ if ($isCurrentHomePage):
     <div class="top-bar">
         <div class="container top-bar-content">
             <div class="top-bar-left">
-                <span class="top-bar-hide-tablet"><i class="fas fa-headphones"></i> <span>Sutis Audio</span></span>
+                <span class="top-bar-hide-tablet"><i class="fas fa-headphones"></i> <span>Acoustic Audio</span></span>
                 <span class="top-bar-divider top-bar-hide-tablet"></span>
                 <span><i class="fas fa-truck"></i> <span>Worldwide Delivery</span></span>
                 <span class="top-bar-divider top-bar-hide-laptop"></span>

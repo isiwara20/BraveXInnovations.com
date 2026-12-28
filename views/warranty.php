@@ -3,10 +3,10 @@ require_once __DIR__ . '/../config/app.php';
 $policyPageTitle = 'Warranty - ' . (defined('SITE_NAME') ? SITE_NAME : 'BRAVEX INNOVATIONS');
 $policyHeroBadge = 'Customer Care';
 $policyHeroTitle = 'Warranty Policy';
-$policyHeroLead = 'Clear coverage for Sutis Audio speakers, earbuds, headphones, chargers, and smart lifestyle gear.';
+$policyHeroLead = 'Clear coverage for Acoustic Audio speakers, earbuds, headphones, chargers, and smart lifestyle gear.';
 $policyUpdated = 'Last updated: December 2026';
 $policyIcon = 'shield-alt';
-$policyHeroImage = 'assets/images/sutis-audio-split.jpg';
+$policyHeroImage = 'assets/images/acoustic-audio-split.jpg';
 require_once __DIR__ . '/partials/etr-policy-layout.php';
 
 $storeName = store_display_name();
