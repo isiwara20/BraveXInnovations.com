@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /supplier/
+Disallow: /config/
+Disallow: /dal/
+Disallow: /bll/
+Disallow: /controllers/
+Disallow: /helpers/
+Disallow: /scripts/
+
+Sitemap: https://bravexinnovations.com/sitemap.xml
