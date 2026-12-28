@@ -52,7 +52,7 @@ if ($currentNavScript === 'shop.php' || strpos($currentNavPath, '/shop.php') !==
 }
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -464,10 +464,22 @@ if ($isCurrentHomePage):
     <script>
         (function(){
             try {
-                if (localStorage.getItem('bravex-theme') === 'dark') {
+                // New key so old "light" prefs from when light was default do not stick
+                var KEY = 'bravex-color-mode';
+                var saved = localStorage.getItem(KEY);
+                if (saved !== 'light' && saved !== 'dark') {
+                    try { localStorage.removeItem('bravex-theme'); } catch (e2) {}
+                    saved = 'dark';
+                    localStorage.setItem(KEY, 'dark');
+                }
+                if (saved === 'light') {
+                    document.documentElement.removeAttribute('data-theme');
+                } else {
                     document.documentElement.setAttribute('data-theme', 'dark');
                 }
-            } catch (e) {}
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
         })();
     </script>
 </head>
@@ -550,16 +562,17 @@ if ($isCurrentHomePage):
                                 btn.classList.toggle('is-dark', isDark);
                             }
                         }
+                        var THEME_KEY = 'bravex-color-mode';
                         var btn = document.getElementById('themeToggleBtn');
                         if (btn) {
                             btn.addEventListener('click', function() {
                                 var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
                                 if (isDark) {
                                     document.documentElement.removeAttribute('data-theme');
-                                    try { localStorage.setItem('bravex-theme', 'light'); } catch (e) {}
+                                    try { localStorage.setItem(THEME_KEY, 'light'); } catch (e) {}
                                 } else {
                                     document.documentElement.setAttribute('data-theme', 'dark');
-                                    try { localStorage.setItem('bravex-theme', 'dark'); } catch (e) {}
+                                    try { localStorage.setItem(THEME_KEY, 'dark'); } catch (e) {}
                                 }
                                 syncThemeUI();
                             });

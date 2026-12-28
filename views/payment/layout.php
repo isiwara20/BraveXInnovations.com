@@ -17,7 +17,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo htmlspecialchars($pageTitle); ?></title>
     <script>
-        (function(){ try { if (localStorage.getItem('bravex-theme') === 'dark') document.documentElement.setAttribute('data-theme','dark'); } catch(e){} })();
+        (function(){ try { var KEY='bravex-color-mode'; var s=localStorage.getItem(KEY); if(s!=='light'&&s!=='dark'){ try{localStorage.removeItem('bravex-theme');}catch(e2){} s='dark'; localStorage.setItem(KEY,'dark'); } if(s==='light'){document.documentElement.removeAttribute('data-theme');}else{document.documentElement.setAttribute('data-theme','dark');} } catch(e){ document.documentElement.setAttribute('data-theme','dark'); } })();
     </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
